@@ -1,0 +1,8 @@
+# Large data files (re-downloadable)
+data/tracts_11/
+data/tracts_24/
+data/tracts_51/
+data/counties_us/
+data/*.zip
+**/__pycache__/
+*.pyc

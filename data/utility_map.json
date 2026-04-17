@@ -1,0 +1,157 @@
+{
+  "11001": {
+    "utility": "Pepco",
+    "monthly_cost": 21.0,
+    "pjm_share": 10.0
+  },
+  "24031": {
+    "utility": "Pepco",
+    "monthly_cost": 21.0,
+    "pjm_share": 10.0
+  },
+  "24033": {
+    "utility": "Pepco",
+    "monthly_cost": 21.0,
+    "pjm_share": 10.0
+  },
+  "24005": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24510": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24003": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24013": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24025": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24027": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24035": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24043": {
+    "utility": "BGE",
+    "monthly_cost": 18.0,
+    "pjm_share": 8.0
+  },
+  "24017": {
+    "utility": "Pepco",
+    "monthly_cost": 21.0,
+    "pjm_share": 10.0
+  },
+  "24009": {
+    "utility": "Pepco",
+    "monthly_cost": 21.0,
+    "pjm_share": 10.0
+  },
+  "51013": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51059": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51600": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51610": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51107": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51153": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51683": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51685": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51510": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51179": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51177": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51033": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51085": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51087": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51760": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51570": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51041": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  },
+  "51145": {
+    "utility": "Dominion",
+    "monthly_cost": 16.0,
+    "pjm_share": 6.0
+  }
+}
